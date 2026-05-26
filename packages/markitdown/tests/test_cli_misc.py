@@ -2,6 +2,8 @@
 import subprocess
 from markitdown import __version__
 
+import utils.transport
+import utils.session
 # This file contains CLI tests that are not directly tested by the FileTestVectors.
 # This includes things like help messages, version numbers, and invalid flags.
 
